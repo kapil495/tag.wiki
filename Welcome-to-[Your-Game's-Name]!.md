@@ -1,4 +1,3 @@
-# **_Welcome to [Your Game's Name]!_**
 # _Game Overview_
 
 _Dive into the fast-paced, action-packed world of [Your Game's Name], a thrilling multiplayer platformer where 30 players compete in an epic chase._
